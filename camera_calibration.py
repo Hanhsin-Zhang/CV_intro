@@ -47,7 +47,7 @@ def find_calibration_images(calib_dir: Path) -> List[Path]:
         raise FileNotFoundError(f"标定图片目录不存在: {calib_dir}")
     
     # 支持的图片格式
-    image_extensions = ['*.jpg', '*.jpeg', '*.png', '*.JPG', '*.JPEG', '*.PNG']
+    image_extensions = ['*.jpg', '*.jpeg', '*.png']
     
     images = []
     for ext in image_extensions:
