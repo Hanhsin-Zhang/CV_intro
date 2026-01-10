@@ -316,8 +316,8 @@ def load_camera_params(yaml_path='camera_params.yaml'):
         dist_coeffs = np.array([1.0028, -0.2904, 0.1990, -0.0646, 0], dtype=np.float64)
         return camera_matrix, dist_coeffs, 1920, 1080
         
-    except (KeyError, yaml.YAMLError) as e:0
-        print(f"错误: 无法解析相机参数文件 '{yaml_path}': {e}").
+    except (KeyError, yaml.YAMLError) as e:
+        print(f"错误: 无法解析相机参数文件 '{yaml_path}': {e}")
         print("使用默认参数")
         camera_matrix = np.array([
             [3064.16, 0, 590.507],
