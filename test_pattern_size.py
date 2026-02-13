@@ -35,7 +35,7 @@ def test_pattern_sizes(image_paths, max_test=10):
                 flags=cv2.CALIB_CB_ADAPTIVE_THRESH + 
                       cv2.CALIB_CB_NORMALIZE_IMAGE
             )
-            
+            print(f"测试尺寸 {width}x{height} 在图片 {img_path.name} 上的结果: {'成功' if ret else '失败'}")
             if ret:
                 success_count += 1
             tested += 1

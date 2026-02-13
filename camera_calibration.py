@@ -73,8 +73,7 @@ def detect_chessboard(image: np.ndarray, pattern_size: Tuple[int, int]) -> Tuple
         image, 
         pattern_size,
         flags=cv2.CALIB_CB_ADAPTIVE_THRESH + 
-              cv2.CALIB_CB_NORMALIZE_IMAGE + 
-              cv2.CALIB_CB_FAST_CHECK
+              cv2.CALIB_CB_NORMALIZE_IMAGE
     )
     
     if ret:
