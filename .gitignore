@@ -6,6 +6,7 @@ __pycache__/
 # C extensions
 *.so
 
+
 # Distribution / packaging
 .Python
 build/
@@ -143,6 +144,7 @@ Thumbs.db
 *~
 
 # Keep pictures directory and all its contents
-!pictures/
-!pictures/**
+# !pictures/
+# !pictures/**
+# better to just not ignore pictures at all
 
